@@ -27,6 +27,8 @@ jobs:
       
       - name: Install, build, and upload your site
         uses: withastro/action@v2
+        with:
+          package-manager: bun
         # Note: If you are using pnpm or yarn, the action usually detects it automatically.
 
   deploy:
