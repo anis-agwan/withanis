@@ -1,43 +1,127 @@
-# Astro Starter Kit: Minimal
+# Portfolio Site
 
-```sh
-bun create astro@latest -- --template minimal
-```
+A modern, fast, and fully responsive personal portfolio built with **Astro**, **React**, and **Tailwind CSS**. Showcase your projects, experience, and skills with a stunning UI and smooth user experience.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Features
+
+- ⚡ **Ultra-fast performance** with Astro's static generation
+- 🎨 **Beautiful UI** built with Tailwind CSS and React components
+- 🌙 **Dark/Light theme toggle** for comfortable viewing
+- 📱 **Fully responsive** design for all devices
+- 🎯 **Featured projects** section highlighting your best work
+- 💼 **Professional experience timeline** from JSON data
+- ✨ **Tech ticker** showcasing technology stack
+- 📮 **Contact form** for connection
+- 🚀 **Optimized for search engines** (SEO-friendly)
+
+## Tech Stack
+
+- **Framework:** Astro
+- **Styling:** Tailwind CSS
+- **Components:** React + Astro
+- **Runtime:** Bun
+- **Language:** TypeScript
 
 ## 🚀 Project Structure
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
+```
+withanis/
 ├── src/
-│   └── pages/
-│       └── index.astro
+│   ├── components/          # Reusable UI components
+│   │   ├── Contact.astro    # Contact form
+│   │   ├── FeaturedProjects.astro
+│   │   ├── Hero.astro       # Landing section
+│   │   ├── Navbar.jsx       # Navigation bar
+│   │   ├── Jobs.jsx         # Experience timeline
+│   │   ├── TechTicker.astro # Technology carousel
+│   │   └── ThemeToggle.jsx  # Dark/Light mode toggle
+│   ├── content/             # JSON data files
+│   │   ├── projects.json    # Project information
+│   │   └── jobs.json        # Work experience data
+│   ├── layouts/
+│   │   └── Layout.astro     # Base page layout
+│   ├── pages/
+│   │   └── index.astro      # Main homepage
+│   └── styles/
+│       └── global.css       # Global styles
+├── public/                  # Static assets
+├── astro.config.mjs         # Astro configuration
+├── tailwind.config.mjs      # Tailwind configuration
+├── tsconfig.json            # TypeScript configuration
 └── package.json
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Getting Started
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+### Prerequisites
 
-Any static assets, like images, can be placed in the `public/` directory.
+- Node.js 16+ (or use Bun runtime)
+- Bun package manager (recommended)
+
+### Installation
+
+```bash
+# Install dependencies
+bun install
+```
+
+### Development
+
+```bash
+# Start dev server at localhost:3000
+bun dev
+```
+
+### Build
+
+```bash
+# Build production-ready site
+bun build
+
+# Preview production build
+bun preview
+```
 
 ## 🧞 Commands
 
 All commands are run from the root of the project, from a terminal:
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `bun install`             | Installs dependencies                            |
-| `bun dev`             | Starts local dev server at `localhost:4321`      |
-| `bun build`           | Build your production site to `./dist/`          |
-| `bun preview`         | Preview your build locally, before deploying     |
-| `bun astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `bun astro -- --help` | Get help using the Astro CLI                     |
+| Command            | Action                                     |
+| :----------------- | :----------------------------------------- |
+| `bun install`      | Installs dependencies                      |
+| `bun dev`          | Starts local dev server at `localhost:3000` |
+| `bun build`        | Build production site to `./dist/`        |
+| `bun preview`      | Preview build locally before deploying     |
+| `bun astro ...`    | Run Astro CLI commands                     |
 
-## 👀 Want to learn more?
+## Customization
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+### Update Your Content
+
+Edit the JSON files in `src/content/` to add your projects and experience:
+
+- **`projects.json`** - Add your portfolio projects with descriptions, tech stack, and links
+- **`jobs.json`** - Add your work experience and job history
+
+### Styling
+
+Customize the theme by editing `tailwind.config.mjs` and `src/styles/global.css`.
+
+## Deployment
+
+Deploy your portfolio with any static hosting service:
+
+- **Vercel** (recommended)
+- **Netlify**
+- **GitHub Pages**
+- **AWS Amplify**
+
+## License
+
+This project is open source and available for personal use.
+
+## Resources
+
+- [Astro Documentation](https://docs.astro.build)
+- [Tailwind CSS Docs](https://tailwindcss.com/docs)
+- [React Documentation](https://react.dev)
