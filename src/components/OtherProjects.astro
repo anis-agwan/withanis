@@ -1,0 +1,47 @@
+---
+import projects from '../content/projects.json';
+
+const otherProjects = projects.filter(p => !p.featured);
+---
+
+<section class="max-w-6xl mx-auto py-24 px-4">
+  
+  <div class="text-center mb-16">
+    <h2 class="text-3xl font-bold mb-4 text-neo-text">Other Noteworthy Projects</h2>
+  </div>
+  
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    {otherProjects.map((project) => (
+      /* Changed <a> to <div>, removed href and target */
+      <div 
+        class="group block bg-white dark:bg-neo-bg border-2 border-neo-border p-8 text-left h-full shadow-neo rounded-neo hover:-translate-y-2 hover:shadow-neo-lg transition-all duration-200 flex flex-col"
+      >
+        <div class="flex justify-between items-center mb-6">
+          <div class="text-neo-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+          </div>
+          
+          {/* REMOVED: The External Link SVG icon that was here */}
+          
+        </div>
+
+        <h3 class="text-xl font-bold mb-4 text-neo-text group-hover:text-neo-primary transition-colors">
+          {project.title}
+        </h3>
+        
+        <p class="text-slate-600 dark:text-slate-400 mb-8 flex-grow text-sm leading-relaxed">
+          {project.description}
+        </p>
+
+        <ul class="flex flex-wrap gap-2 mt-auto">
+          {project.tech.map(t => (
+            <li class="font-mono text-xs text-slate-500 dark:text-slate-400 mr-2">
+              {t}
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div>
+
+</section>

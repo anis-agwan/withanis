@@ -1,17 +1,78 @@
 ---
-
+import Layout from "../layouts/Layout.astro";
+import Hero from "../components/Hero.astro";
+import Jobs from "../components/Jobs.jsx";
+import FeaturedProjects from "../components/FeaturedProjects.astro";
+import OtherProjects from "../components/OtherProjects.astro";
+import Contact from "../components/Contact.astro";
+import TechTicker from '../components/TechTicker.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="Anis Agwan | Software Engineer">
+	<main class="relative">
+		{/* --- SECTION 1: HERO --- */}
+		{/* Invisible Anchor (Pulls the view up so Hero isn't covered) */}
+		<div id="about" class="absolute top-0"></div>
+
+		{/* Sticky Visual Layer */}
+		{/* Sticky Visual Layer */}
+        {/* CHANGED: min-h-screen -> h-screen | Added: relative overflow-hidden */}
+        <div
+            class="sticky top-0 z-0 h-screen flex flex-col justify-center bg-neo-bg px-4 md:px-0 relative overflow-hidden"
+        >
+            {/* Hero Text */}
+            <div class="flex-grow flex flex-col justify-center pb-20"> {/* Added pb-20 to ensure text doesn't overlap ticker */}
+                <Hero />
+            </div>
+
+            {/* 2. The Ticker (Pinned to bottom) */}
+            {/* CHANGED: Absolute positioning forces it to stay visible on screen */}
+            <div class="absolute bottom-0 left-0 w-full z-10">
+                <TechTicker />
+            </div>
+        </div>
+
+		{/* --- SECTION 2: JOBS --- */}
+		{/* Invisible Anchor */}
+		<div class="relative">
+			<div id="jobs" class="absolute"></div>
+		</div>
+
+		{/* Sticky Visual Layer (This slides over the Hero) */}
+		<div
+			class="sticky top-0 z-10 h-screen flex flex-col justify-center bg-neo-bg border-t-2 border-neo-border shadow-[0px_-5px_10px_rgba(0,0,0,0.1)] px-4 md:px-0 overflow-hidden"
+		>
+			<div class="w-full">
+				<Jobs client:visible />
+			</div>
+		</div>
+
+		{/* --- SECTION 3: WORK --- */}
+		{/* Invisible Anchor */}
+		<div class="relative">
+			<div id="work" class="absolute "></div>
+		</div>
+
+		{/* Visual Layer (Slides over Experience) */}
+		<div
+			class="sticky z-20 bg-neo-bg border-t-2 border-neo-border shadow-[0px_-5px_10px_rgba(0,0,0,0.1)] px-4 md:px-0"
+		>
+			<div class="py-12 md:py-24">
+				<FeaturedProjects />
+				<OtherProjects />
+			</div>
+		</div>
+
+		{/* Contact Anchor */}
+		<div class="relative">
+			<div id="contact" class="absolute"></div>
+		</div>
+		{/* LAYER 4: CONTACT */}
+        {/* New Layer! Slides over Projects */}
+        <div data-section="contact" class="relative z-30 min-h-screen flex flex-col justify-center bg-neo-bg border-t-2 border-neo-border shadow-[0px_-5px_10px_rgba(0,0,0,0.1)] px-4 md:px-0">
+            <div class="w-full">
+                <Contact />
+            </div>
+        </div>
+	</main>
+</Layout>

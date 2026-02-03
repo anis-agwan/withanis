@@ -1,0 +1,46 @@
+[
+  {
+    "title": "AI Notification Agent",
+    "language": "python",
+    "description": "An internal AI tool for developer's support teams. It uses Python, FastAPI, and LangGraph to orchestrate ReAct-style LLM workflows, allowing users to diagnose notification failures and perform root-cause analysis via a natural language chat interface.",
+    "tech": ["Python", "FastAPI", "LangGraph", "React", "TypeScript"],
+    "github": "#",
+    "external": "#",
+    "image": "https://via.placeholder.com/600x400/8b5cf6/ffffff?text=AI+Agent",
+    "featured": true
+  },
+  {
+    "title": "Serverless Text-to-Speech",
+    "language": "javascript",
+    "description": "A serverless Chrome extension engineered with Node.js and AWS Lambda. It leverages Amazon Polly for direct in-page text-to-speech conversion and uses DynamoDB/S3 for efficient data caching and retrieval.",
+    "tech": ["Node.js", "AWS Lambda", "Amazon Polly", "DynamoDB"],
+    "github": "#",
+    "external": "#",
+    "image": "https://via.placeholder.com/600x400/facc15/000000?text=AWS+Polly",
+    "featured": true
+  },
+  {
+    "title": "Customer Churn Predictor",
+    "description": "A machine learning pipeline achieving 91% accuracy in predicting user churn. Processed over 20M+ records using optimized SQL queries and a MongoDB to PostgreSQL ETL pipeline.",
+    "tech": ["Python", "Scikit-Learn", "PostgreSQL", "Kafka"],
+    "github": "#",
+    "external": "#",
+    "featured": false
+  },
+  {
+    "title": "Automated EC2 Scheduler",
+    "description": "Infrastructure automation script that reduced cloud costs by $10k. Uses AWS Lambda and CloudWatch events to automatically schedule and manage EC2 instance uptime.",
+    "tech": ["AWS Lambda", "CloudWatch", "Python"],
+    "github": "#",
+    "external": "#",
+    "featured": false
+  },
+  {
+    "title": "Campus Ride-Hailing Platform",
+    "description": "Engineered a real-time transport system for student safety. Built native SwiftUI apps synchronized via Firebase and Java gRPC microservices using Protocol Buffers for high-performance communication and live tracking.",
+    "tech": ["Java", "gRPC", "SwiftUI", "Firebase", "Google Maps"],
+    "github": "#",
+    "external": "#",
+    "featured": false
+  }
+]

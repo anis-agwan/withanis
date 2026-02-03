@@ -1,0 +1,47 @@
+[
+  {
+    "company": "Walmart Global Tech",
+    "role": "Software Developer",
+    "range": "Apr 2025 - Present",
+    "url": "https://walmart.com",
+    "descriptions": [
+      "Designed & enhanced the centralized Notifications Platform, building scalable Java Spring Boot microservices with Apache Kafka to handle 125M+ daily notifications at 1450 TPS[cite: 7].",
+      "Built an AI-agent for Notification Support using Python, FastAPI, and LangGraph, orchestrating ReAct-style LLM workflows for diagnostics and root-cause analysis[cite: 10].",
+      "Integrated AI agent into a React + TypeScript chat UI, allowing internal teams to interact with the agent for real-time diagnostics[cite: 10].",
+      "Improved Kafka pipeline throughput by 35% and reduced message size by 64% by integrating Avro serialization with Schema Registry[cite: 8].",
+      "Implemented Resilience4j circuit breakers to retry failed Kafka messages, ensuring graceful degradation and reliable delivery[cite: 9]."
+    ]
+  },
+  {
+    "company": "Binghamton University",
+    "role": "Research Intern",
+    "range": "Aug 2022 - Apr 2025",
+    "url": "https://binghamton.edu",
+    "descriptions": [
+      "Modernized a legacy application into a full-stack web app using Java 17, Spring Boot, React, & Next.js, improving operational efficiency by 75%[cite: 15].",
+      "Architected scalable service-oriented microservices with RESTful APIs on Amazon RDS Oracle, reducing server response time by 30%[cite: 16].",
+      "Pioneered an automated EC2 scheduling system with Lambda & CloudWatch, achieving $10k in cost savings[cite: 17].",
+      "Deployed Docker containers on AWS EC2 using Jenkins CI/CD pipelines[cite: 17]."
+    ]
+  },
+  {
+    "company": "6DegreesIT",
+    "role": "Jr. iOS Developer",
+    "range": "Aug 2021 - Jan 2022",
+    "url": "#",
+    "descriptions": [
+      "Developed & launched 3 iOS applications using UIKit, Swift, and SwiftUI, utilizing efficient MVC architecture[cite: 21].",
+      "Implemented unit and UI tests using XCTest & Nimble, increasing code coverage and reducing defects by 20%[cite: 22]."
+    ]
+  },
+  {
+    "company": "Semusi Tech",
+    "role": "Python Developer",
+    "range": "Jul 2020 - Dec 2020",
+    "url": "#",
+    "descriptions": [
+      "Built a 91% accurate churn prediction model using KNN & Random Forest, optimizing SQL queries over 20M+ records[cite: 25].",
+      "Developed Flask REST APIs integrated with Apache Kafka for real-time analytics to support strategic decision-making[cite: 26]."
+    ]
+  }
+]

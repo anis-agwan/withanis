@@ -4,6 +4,12 @@
 @tailwind components;
 @tailwind utilities;
 
+html {
+  scroll-behavior: smooth;
+  /* This ensures anchor links stop just below your navbar */
+  scroll-padding-top: 100px;
+}
+
 :root {
   /* LIGHT MODE (Default) */
   --neo-bg: #FFFAF0;       /* Floral White */
@@ -13,6 +19,8 @@
   --neo-primary: #8b5cf6;  /* Violet */
   --neo-secondary: #ec4899;/* Pink */
   --neo-accent: #facc15;   /* Yellow */
+  --neo-cyan: #06b6d4;   /* Cyan-500: Deep Electric Blue */
+  --neo-mint: #10b981;   /* Emerald-500: Vibrant Mint Green */
 }
 
 .dark {
@@ -24,6 +32,8 @@
   --neo-primary: #a78bfa;  /* Lighter Violet */
   --neo-secondary: #f472b6;/* Lighter Pink */
   --neo-accent: #fde047;   /* Lighter Yellow */
+  --neo-cyan: #22d3ee;   /* Cyan-400 */
+  --neo-mint: #34d399;   /* Emerald-400 */
 }
 
 body {
