@@ -46,10 +46,10 @@ const Navbar = () => {
 
     return (
         <nav class="fixed top-0 w-full z-40 transition-all duration-300 border-b border-white/10 dark:border-white/5 bg-white/80 dark:bg-[#0B1120]/80 backdrop-blur-md">
-            <div class="max-w-6xl mx-auto px-6 py-0 flex justify-between items-center">
+            <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
                 {/* Logo / Home Link */}
-                <a href="/withanis/" className="hover:-translate-y-1 transition-transform">
-                    <img src="/logo_bg_wo.png" alt="Anis Agwan" className="h-16 w-auto rounded-full" />
+                <a href="/withanis/" className="text-neo-primary font-mono text-2xl font-bold hover:-translate-y-1 hover:text-neo-secondary transition-transform">
+                    {"{AA}"}
                 </a>
 
                 {/* Desktop Links */}
